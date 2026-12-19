@@ -159,6 +159,36 @@
       "code": "32",
       "name": "Sticker 32",
       "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "41",
+      "name": "PT set: systems strip",
+      "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "42",
+      "name": "PT set: boarding pass",
+      "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "43",
+      "name": "PT set: dotted card",
+      "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "44",
+      "name": "PT set: lime SCAN label",
+      "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "45",
+      "name": "PT set: small lime QR",
+      "to": "https://praveentak.dev/"
+    },
+    {
+      "code": "46",
+      "name": "PT set: small orange QR",
+      "to": "https://praveentak.dev/"
     }
   ]
 }
