@@ -6,26 +6,6 @@
       "to": "https://praveentak.dev/"
     },
     {
-      "code": "02",
-      "name": "Sticker 02",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "03",
-      "name": "Sticker 03",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "04",
-      "name": "Sticker 04",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "05",
-      "name": "Sticker 05",
-      "to": "https://praveentak.dev/"
-    },
-    {
       "code": "06",
       "name": "Boarding pass strip",
       "to": "https://praveentak.dev/"
@@ -33,41 +13,6 @@
     {
       "code": "07",
       "name": "Dotted QR card",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "08",
-      "name": "Sticker 08",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "09",
-      "name": "Sticker 09",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "10",
-      "name": "Sticker 10",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "11",
-      "name": "Sticker 11",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "12",
-      "name": "Sticker 12",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "13",
-      "name": "Sticker 13",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "14",
-      "name": "Sticker 14",
       "to": "https://praveentak.dev/"
     },
     {
@@ -82,112 +27,42 @@
     },
     {
       "code": "17",
-      "name": "Sticker 17",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "18",
-      "name": "Sticker 18",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "19",
-      "name": "Sticker 19",
+      "name": "Pink square label",
       "to": "https://praveentak.dev/"
     },
     {
       "code": "20",
-      "name": "Sticker 20",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "21",
-      "name": "Sticker 21",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "22",
-      "name": "Sticker 22",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "23",
-      "name": "Sticker 23",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "24",
-      "name": "Sticker 24",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "25",
-      "name": "Sticker 25",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "26",
-      "name": "Sticker 26",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "27",
-      "name": "Sticker 27",
+      "name": "Cream label",
       "to": "https://praveentak.dev/"
     },
     {
       "code": "28",
-      "name": "Sticker 28",
+      "name": "Lime Jaipur label",
       "to": "https://praveentak.dev/"
     },
     {
       "code": "29",
-      "name": "Sticker 29",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "30",
-      "name": "Sticker 30",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "31",
-      "name": "Sticker 31",
+      "name": "Project list label",
       "to": "https://praveentak.dev/"
     },
     {
       "code": "32",
-      "name": "Sticker 32",
+      "name": "Black QR plate",
       "to": "https://praveentak.dev/"
     },
     {
-      "code": "41",
-      "name": "PT set: systems strip",
+      "code": "35",
+      "name": "Tear-off ticket, stripes",
       "to": "https://praveentak.dev/"
     },
     {
-      "code": "42",
-      "name": "PT set: boarding pass",
+      "code": "36",
+      "name": "Tear-off ticket, ornament",
       "to": "https://praveentak.dev/"
     },
     {
-      "code": "43",
-      "name": "PT set: dotted card",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "44",
-      "name": "PT set: lime SCAN label",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "45",
-      "name": "PT set: small lime QR",
-      "to": "https://praveentak.dev/"
-    },
-    {
-      "code": "46",
-      "name": "PT set: small orange QR",
+      "code": "37",
+      "name": "Tear-off ticket, discs",
       "to": "https://praveentak.dev/"
     }
   ]
