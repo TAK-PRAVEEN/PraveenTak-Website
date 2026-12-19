@@ -36,6 +36,16 @@ const profile = defineCollection({
   }),
 });
 
+const stickers = defineCollection({
+  // Printed QR stickers: /0/<code> → `to` (src/pages/0/[code].ts). Edited as a Keystatic singleton.
+  loader: file("src/content/stickers.json", { parser: (text) => [{ id: "main", ...JSON.parse(text) }] }),
+  schema: z.object({
+    links: z
+      .array(z.object({ code: z.string().regex(/^\d{2}$/), name: z.string(), to: z.url({ protocol: /^https$/ }) }))
+      .refine((l) => new Set(l.map((x) => x.code)).size === l.length, "Two sticker links have the same number"),
+  }),
+});
+
 const experience = defineCollection({
   // One JSON file per entry (file name = id), edited in Keystatic.
   loader: glob({ pattern: "*.json", base: "./src/content/experience" }),
@@ -140,4 +150,4 @@ const experiments = defineCollection({
   }),
 });
 
-export const collections = { profile, experience, certifications, projects, lab, experiments };
+export const collections = { profile, stickers, experience, certifications, projects, lab, experiments };

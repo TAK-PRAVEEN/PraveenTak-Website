@@ -35,10 +35,26 @@ export default config({
       Work: ["projects"],
       Research: ["lab", "experiments"],
       Career: ["experience", "certifications"],
+      Stickers: ["stickers"],
     },
   },
 
   singletons: {
+    stickers: singleton({
+      label: "Sticker links",
+      path: "src/content/stickers",
+      format: { data: "json" },
+      schema: {
+        links: fields.array(
+          fields.object({
+            code: fields.text({ label: "Number on the sticker", description: "Two digits, e.g. 07. Printed in the QR code: never change it.", validation: { isRequired: true, pattern: { regex: /^\d{2}$/, message: "Use two digits" } } }),
+            name: fields.text({ label: "Sticker name" }),
+            to: fields.url({ label: "Opens this page", description: "Full address starting with https://", validation: { isRequired: true } }),
+          }),
+          { label: "Links", description: "Where each printed QR code goes. Live a few minutes after saving.", itemLabel: (p) => `${p.fields.code.value} — ${p.fields.name.value}` },
+        ),
+      },
+    }),
     profile: singleton({
       label: "Profile",
       path: "src/content/profile",
